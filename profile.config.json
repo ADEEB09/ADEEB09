@@ -1,0 +1,60 @@
+{
+  "login": "ADEEB09",
+  "pixel_name": "ADEEB",
+  "full_name": "Adeeb Javed",
+  "role": "full-stack developer",
+  "tagline": "JavaScript / TypeScript / Python / Java",
+  "tagline2": "building outage-management, network-health & SCADA tooling",
+  "avatar_mode": "ink",
+  "theme": "dark",
+  "_theme_help": "dark = always dark panels (looks the same in GitHub light and dark mode); auto = follows the viewer's GitHub theme",
+
+  "about": [
+    {"ref": "HEAD -> main", "msg": "shipping Outage-Management-System: JS, PostgreSQL & Docker"},
+    {"msg": "building network-health-frontend in TypeScript"},
+    {"msg": "wrote scada-simulator, a SCADA simulator in Python"},
+    {"msg": "booking-service: backend service in Java"},
+    {"msg": "studentcrudop: CRUD operations in C#"},
+    {"msg": "init: first commits with HTML, CSS & Bootstrap (2023)"}
+  ],
+
+  "stack": [
+    {"mono": "JS", "label": "JavaScript"},
+    {"mono": "TS", "label": "TypeScript"},
+    {"mono": "RE", "label": "React"},
+    {"mono": "PY", "label": "Python"},
+    {"mono": "JV", "label": "Java"},
+    {"mono": "C#", "label": "C#"},
+    {"mono": "<>", "label": "HTML"},
+    {"mono": "{}", "label": "CSS"},
+    {"mono": "PG", "label": "PostgreSQL"},
+    {"mono": "DK", "label": "Docker"}
+  ],
+
+  "languages": {
+    "exclude": ["HTML", "CSS"],
+    "skip_repos": ["Outage-Management-System-old"],
+    "rename": {"PLpgSQL": "PL/pgSQL", "Dockerfile": "Docker"}
+  },
+
+  "projects": [
+    {"repo": "Outage-Management-System",
+     "desc": "Outage management system: a JavaScript app backed by PostgreSQL, containerized with Docker.",
+     "tags": ["JavaScript", "PostgreSQL", "Docker"]},
+    {"repo": "network-health-frontend",
+     "desc": "Frontend for monitoring network health, written in TypeScript and shipped with Docker.",
+     "tags": ["TypeScript", "CSS", "Docker"]},
+    {"repo": "scada-simulator",
+     "desc": "SCADA simulator in Python with a small JavaScript web view and a Docker setup.",
+     "tags": ["Python", "JavaScript", "Docker"]},
+    {"repo": "booking-service",
+     "desc": "Booking service backend written in Java.",
+     "tags": ["Java"]}
+  ],
+
+  "socials": [
+    {"label": "GitHub", "mono": "GH", "handle": "@ADEEB09", "url": "https://github.com/ADEEB09"},
+    {"label": "Repositories", "mono": "{}", "handle": "all projects", "url": "https://github.com/ADEEB09?tab=repositories"}
+  ],
+  "_socials_help": "Add more buttons, e.g. {\"label\": \"LinkedIn\", \"mono\": \"IN\", \"handle\": \"adeeb-javed\", \"url\": \"https://linkedin.com/in/...\"} or {\"label\": \"Email\", \"mono\": \"@\", \"handle\": \"you@mail.com\", \"url\": \"mailto:you@mail.com\"}"
+}
