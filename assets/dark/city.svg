@@ -35,7 +35,7 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <defs><linearGradient id="sheen" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
 <g transform="translate(5 5)"><g class="enter" style="animation-delay:0s"><g class="hov" style="animation-duration:12.09s;animation-delay:1.98s"><clipPath id="pclip"><rect x=".5" y=".5" width="935" height="419" rx="16"/></clipPath><rect x=".5" y=".5" width="935" height="419" rx="16" fill="#0d1117" stroke="#262c36"/>
 <g transform="translate(28 24)">
-<g class="fade" style="animation-delay:0.2s"><rect x="0" y="10" width="10" height="10" rx="2" fill="#ff3344"/><text x="18" y="20" font-size="14" fill="#e6edf3" font-weight="700">activity</text><text x="97.2" y="20" font-size="12" fill="#8b949e">3D contribution city  ·  301 contributions  ·  25-day streak</text></g>
+<g class="fade" style="animation-delay:0.2s"><rect x="0" y="10" width="10" height="10" rx="2" fill="#ff3344"/><text x="18" y="20" font-size="14" fill="#e6edf3" font-weight="700">activity</text><text x="97.2" y="20" font-size="12" fill="#8b949e">3D contribution city  ·  313 contributions  ·  25-day streak</text></g>
 <g class="fade" style="animation-delay:0.3s"><polygon points="4,175 807,175 856,122.5 53,122.5" fill="#161b22" opacity=".35" stroke="#262c36"/></g>
 <polygon points="52,124.5 63.5,124.5 69.1,118.5 57.6,118.5" fill="#1a1f27"/>
 <polygon points="67,124.5 78.5,124.5 84.1,118.5 72.6,118.5" fill="#1a1f27"/>
@@ -301,7 +301,7 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <g class="rise" style="animation-delay:2.11s"><polygon points="770.5,156 770.5,133.34 776.1,127.34 776.1,150" fill="#25070a"/><polygon points="759,133.34 770.5,133.34 776.1,127.34 764.6,127.34" fill="#7d5155" class="wv" style="animation-delay:5.45s"/><rect x="759" y="133.34" width="11.5" height="22.66" fill="#4a0e13"/></g>
 <g class="rise" style="animation-delay:2.14s"><polygon points="785.5,156 785.5,94.18 791.1,88.18 791.1,150" fill="#801a22"/><polygon points="774,94.18 785.5,94.18 791.1,88.18 779.6,88.18" fill="#ff6c78" class="wv" style="animation-delay:5.5s"/><rect x="774" y="94.18" width="11.5" height="61.82" fill="#ff3344"/></g>
 <g class="rise" style="animation-delay:2.17s"><polygon points="800.5,156 800.5,111.72 806.1,105.72 806.1,150" fill="#681016"/><polygon points="789,111.72 800.5,111.72 806.1,105.72 794.6,105.72" fill="#de5e67" class="wv" style="animation-delay:5.55s"/><rect x="789" y="111.72" width="11.5" height="44.28" fill="#d11f2c"/></g>
-<g class="rise" style="animation-delay:2.2s"><polygon points="815.5,156 815.5,133.34 821.1,127.34 821.1,150" fill="#25070a"/><polygon points="804,133.34 815.5,133.34 821.1,127.34 809.6,127.34" fill="#7d5155" class="wv" style="animation-delay:5.6s"/><rect x="804" y="133.34" width="11.5" height="22.66" fill="#4a0e13"/></g>
+<g class="rise" style="animation-delay:2.2s"><polygon points="815.5,156 815.5,96.45 821.1,90.45 821.1,150" fill="#801a22"/><polygon points="804,96.45 815.5,96.45 821.1,90.45 809.6,90.45" fill="#ff6c78" class="wv" style="animation-delay:5.6s"/><rect x="804" y="96.45" width="11.5" height="59.55" fill="#ff3344"/></g>
 <polygon points="17,162 28.5,162 34.1,156 22.6,156" fill="#1a1f27"/>
 <polygon points="32,162 43.5,162 49.1,156 37.6,156" fill="#1a1f27"/>
 <polygon points="47,162 58.5,162 64.1,156 52.6,156" fill="#1a1f27"/>
@@ -354,6 +354,7 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <g class="rise" style="animation-delay:2.09s"><polygon points="763.5,163.5 763.5,125.29 769.1,119.29 769.1,157.5" fill="#480a10"/><polygon points="752,125.29 763.5,125.29 769.1,119.29 757.6,119.29" fill="#ae575e" class="wv" style="animation-delay:5.45s"/><rect x="752" y="125.29" width="11.5" height="38.21" fill="#8f1520"/></g>
 <g class="rise" style="animation-delay:2.12s"><polygon points="778.5,163.5 778.5,128.63 784.1,122.63 784.1,157.5" fill="#480a10"/><polygon points="767,128.63 778.5,128.63 784.1,122.63 772.6,122.63" fill="#ae575e" class="wv" style="animation-delay:5.5s"/><rect x="767" y="128.63" width="11.5" height="34.87" fill="#8f1520"/></g>
 <g class="rise" style="animation-delay:2.15s"><polygon points="793.5,163.5 793.5,136.25 799.1,130.25 799.1,157.5" fill="#25070a"/><polygon points="782,136.25 793.5,136.25 799.1,130.25 787.6,130.25" fill="#7d5155" class="wv" style="animation-delay:5.55s"/><rect x="782" y="136.25" width="11.5" height="27.25" fill="#4a0e13"/></g>
+<polygon points="797,162 808.5,162 814.1,156 802.6,156" fill="#1a1f27"/>
 <polygon points="10,169.5 21.5,169.5 27.1,163.5 15.6,163.5" fill="#1a1f27"/>
 <polygon points="25,169.5 36.5,169.5 42.1,163.5 30.6,163.5" fill="#1a1f27"/>
 <polygon points="40,169.5 51.5,169.5 57.1,163.5 45.6,163.5" fill="#1a1f27"/>
@@ -406,7 +407,6 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <g class="rise" style="animation-delay:2.07s"><polygon points="756.5,171 756.5,139.75 762.1,133.75 762.1,165" fill="#480a10"/><polygon points="745,139.75 756.5,139.75 762.1,133.75 750.6,133.75" fill="#ae575e" class="wv" style="animation-delay:5.45s"/><rect x="745" y="139.75" width="11.5" height="31.25" fill="#8f1520"/></g>
 <g class="rise" style="animation-delay:2.1s"><polygon points="771.5,171 771.5,143.75 777.1,137.75 777.1,165" fill="#25070a"/><polygon points="760,143.75 771.5,143.75 777.1,137.75 765.6,137.75" fill="#7d5155" class="wv" style="animation-delay:5.5s"/><rect x="760" y="143.75" width="11.5" height="27.25" fill="#4a0e13"/></g>
 <g class="rise" style="animation-delay:2.13s"><polygon points="786.5,171 786.5,139.75 792.1,133.75 792.1,165" fill="#480a10"/><polygon points="775,139.75 786.5,139.75 792.1,133.75 780.6,133.75" fill="#ae575e" class="wv" style="animation-delay:5.55s"/><rect x="775" y="139.75" width="11.5" height="31.25" fill="#8f1520"/></g>
-<g class="fade" style="animation-delay:2.8s"><g class="bob"><polygon points="807.55,111.34 817.55,111.34 812.55,118.34" fill="#ff3344"/><text x="812.55" y="106.34" font-size="10" fill="#ff3344" font-weight="700" text-anchor="middle">today</text></g></g>
 <g class="fade" style="animation-delay:1.06s"><text x="55" y="191" font-size="10" fill="#8b949e">Jan</text></g>
 <g class="fade" style="animation-delay:1.14s"><text x="115" y="191" font-size="10" fill="#8b949e">Feb</text></g>
 <g class="fade" style="animation-delay:1.22s"><text x="175" y="191" font-size="10" fill="#8b949e">Mar</text></g>
@@ -420,7 +420,7 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <g class="fade" style="animation-delay:1.92s"><text x="700" y="191" font-size="10" fill="#8b949e">Nov</text></g>
 <g class="fade" style="animation-delay:2.02s"><text x="775" y="191" font-size="10" fill="#8b949e">Dec</text></g>
 <rect class="grow" x="745" y="201.0" width="56.5" height="3" rx="1.5" fill="#ff3344" style="animation-delay:2.6s"/>
-<g class="fade" style="animation-delay:3s"><text x="801.5" y="220" font-size="11" fill="#ff3344" text-anchor="end">current streak: Nov 23 -&gt; Dec 17</text></g>
+<g class="fade" style="animation-delay:3s"><text x="801.5" y="220" font-size="11" fill="#ff3344" text-anchor="end">current streak: Nov 24 -&gt; Dec 18</text></g>
 <text x="10" y="220" font-size="10" fill="#8b949e">less</text>
 <rect x="40" y="210.0" width="12" height="12" rx="2.5" fill="#161b22"/>
 <rect x="55" y="210.0" width="12" height="12" rx="2.5" fill="#4a0e13"/>
@@ -429,26 +429,26 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <rect x="100" y="210.0" width="12" height="12" rx="2.5" fill="#ff3344"/>
 <text x="119" y="220" font-size="10" fill="#8b949e">more</text>
 <g class="fade" style="animation-delay:0.8s"><text x="0" y="248" font-size="11.5" fill="#e6edf3" font-weight="700">by weekday</text><text x="79" y="248" font-size="10.5" fill="#8b949e">last 365 days</text></g>
-<g class="rise" style="animation-delay:1.2s"><polygon points="34,350 34,336.68 43,328.68 43,342" fill="#681016"/><polygon points="8,336.68 34,336.68 43,328.68 17,328.68" fill="#de5e67"/><rect x="8" y="336.68" width="26" height="13.32" fill="#d11f2c"/></g>
-<g class="fade" style="animation-delay:1.6s"><text x="25" y="323.68" font-size="10.5" fill="#e6edf3" text-anchor="middle">10</text></g>
+<g class="rise" style="animation-delay:1.2s"><polygon points="34,350 34,336.81 43,328.81 43,342" fill="#681016"/><polygon points="8,336.81 34,336.81 43,328.81 17,328.81" fill="#de5e67"/><rect x="8" y="336.81" width="26" height="13.19" fill="#d11f2c"/></g>
+<g class="fade" style="animation-delay:1.6s"><text x="25" y="323.81" font-size="10.5" fill="#e6edf3" text-anchor="middle">10</text></g>
 <text x="21" y="365" font-size="10" fill="#8b949e" text-anchor="middle">Su</text>
-<g class="rise" style="animation-delay:1.3s"><polygon points="91.14,350 91.14,291.97 100.14,283.97 100.14,342" fill="#681016"/><polygon points="65.14,291.97 91.14,291.97 100.14,283.97 74.14,283.97" fill="#de5e67"/><rect x="65.14" y="291.97" width="26" height="58.03" fill="#d11f2c"/></g>
-<g class="fade" style="animation-delay:1.7s"><text x="82.14" y="278.97" font-size="10.5" fill="#e6edf3" text-anchor="middle">58</text></g>
+<g class="rise" style="animation-delay:1.3s"><polygon points="91.14,350 91.14,292.7 100.14,284.7 100.14,342" fill="#681016"/><polygon points="65.14,292.7 91.14,292.7 100.14,284.7 74.14,284.7" fill="#de5e67"/><rect x="65.14" y="292.7" width="26" height="57.3" fill="#d11f2c"/></g>
+<g class="fade" style="animation-delay:1.7s"><text x="82.14" y="279.7" font-size="10.5" fill="#e6edf3" text-anchor="middle">58</text></g>
 <text x="78.14" y="365" font-size="10" fill="#8b949e" text-anchor="middle">Mo</text>
-<g class="rise" style="animation-delay:1.4s"><polygon points="148.29,350 148.29,295.7 157.29,287.7 157.29,342" fill="#681016"/><polygon points="122.29,295.7 148.29,295.7 157.29,287.7 131.29,287.7" fill="#de5e67"/><rect x="122.29" y="295.7" width="26" height="54.3" fill="#d11f2c"/></g>
-<g class="fade" style="animation-delay:1.8s"><text x="139.29" y="282.7" font-size="10.5" fill="#e6edf3" text-anchor="middle">54</text></g>
+<g class="rise" style="animation-delay:1.4s"><polygon points="148.29,350 148.29,296.38 157.29,288.38 157.29,342" fill="#681016"/><polygon points="122.29,296.38 148.29,296.38 157.29,288.38 131.29,288.38" fill="#de5e67"/><rect x="122.29" y="296.38" width="26" height="53.62" fill="#d11f2c"/></g>
+<g class="fade" style="animation-delay:1.8s"><text x="139.29" y="283.38" font-size="10.5" fill="#e6edf3" text-anchor="middle">54</text></g>
 <text x="135.29" y="365" font-size="10" fill="#8b949e" text-anchor="middle">Tu</text>
-<g class="rise" style="animation-delay:1.5s"><polygon points="205.43,350 205.43,278 214.43,270 214.43,342" fill="#801a22"/><polygon points="179.43,278 205.43,278 214.43,270 188.43,270" fill="#ff6c78"/><rect x="179.43" y="278" width="26" height="72" fill="#ff3344"/></g>
-<g class="fade" style="animation-delay:1.9s"><text x="196.43" y="265" font-size="10.5" fill="#e6edf3" text-anchor="middle">73</text></g>
+<g class="rise" style="animation-delay:1.5s"><polygon points="205.43,350 205.43,278.92 214.43,270.92 214.43,342" fill="#681016"/><polygon points="179.43,278.92 205.43,278.92 214.43,270.92 188.43,270.92" fill="#de5e67"/><rect x="179.43" y="278.92" width="26" height="71.08" fill="#d11f2c"/></g>
+<g class="fade" style="animation-delay:1.9s"><text x="196.43" y="265.92" font-size="10.5" fill="#e6edf3" text-anchor="middle">73</text></g>
 <text x="192.43" y="365" font-size="10" fill="#8b949e" text-anchor="middle">We</text>
-<g class="rise" style="animation-delay:1.6s"><polygon points="262.57,350 262.57,288.25 271.57,280.25 271.57,342" fill="#681016"/><polygon points="236.57,288.25 262.57,288.25 271.57,280.25 245.57,280.25" fill="#de5e67"/><rect x="236.57" y="288.25" width="26" height="61.75" fill="#d11f2c"/></g>
-<g class="fade" style="animation-delay:2s"><text x="253.57" y="275.25" font-size="10.5" fill="#e6edf3" text-anchor="middle">62</text></g>
+<g class="rise" style="animation-delay:1.6s"><polygon points="262.57,350 262.57,278 271.57,270 271.57,342" fill="#801a22"/><polygon points="236.57,278 262.57,278 271.57,270 245.57,270" fill="#ff6c78"/><rect x="236.57" y="278" width="26" height="72" fill="#ff3344"/></g>
+<g class="fade" style="animation-delay:2s"><text x="253.57" y="265" font-size="10.5" fill="#e6edf3" text-anchor="middle">74</text></g>
 <text x="249.57" y="365" font-size="10" fill="#8b949e" text-anchor="middle">Th</text>
-<g class="rise" style="animation-delay:1.7s"><polygon points="319.71,350 319.71,315.26 328.71,307.26 328.71,342" fill="#681016"/><polygon points="293.71,315.26 319.71,315.26 328.71,307.26 302.71,307.26" fill="#de5e67"/><rect x="293.71" y="315.26" width="26" height="34.74" fill="#d11f2c"/></g>
-<g class="fade" style="animation-delay:2.1s"><text x="310.71" y="302.26" font-size="10.5" fill="#e6edf3" text-anchor="middle">33</text></g>
+<g class="rise" style="animation-delay:1.7s"><polygon points="319.71,350 319.71,315.68 328.71,307.68 328.71,342" fill="#681016"/><polygon points="293.71,315.68 319.71,315.68 328.71,307.68 302.71,307.68" fill="#de5e67"/><rect x="293.71" y="315.68" width="26" height="34.32" fill="#d11f2c"/></g>
+<g class="fade" style="animation-delay:2.1s"><text x="310.71" y="302.68" font-size="10.5" fill="#e6edf3" text-anchor="middle">33</text></g>
 <text x="306.71" y="365" font-size="10" fill="#8b949e" text-anchor="middle">Fr</text>
-<g class="rise" style="animation-delay:1.8s"><polygon points="376.86,350 376.86,335.75 385.86,327.75 385.86,342" fill="#681016"/><polygon points="350.86,335.75 376.86,335.75 385.86,327.75 359.86,327.75" fill="#de5e67"/><rect x="350.86" y="335.75" width="26" height="14.25" fill="#d11f2c"/></g>
-<g class="fade" style="animation-delay:2.2s"><text x="367.86" y="322.75" font-size="10.5" fill="#e6edf3" text-anchor="middle">11</text></g>
+<g class="rise" style="animation-delay:1.8s"><polygon points="376.86,350 376.86,335.89 385.86,327.89 385.86,342" fill="#681016"/><polygon points="350.86,335.89 376.86,335.89 385.86,327.89 359.86,327.89" fill="#de5e67"/><rect x="350.86" y="335.89" width="26" height="14.11" fill="#d11f2c"/></g>
+<g class="fade" style="animation-delay:2.2s"><text x="367.86" y="322.89" font-size="10.5" fill="#e6edf3" text-anchor="middle">11</text></g>
 <text x="363.86" y="365" font-size="10" fill="#8b949e" text-anchor="middle">Sa</text>
 <g class="fade" style="animation-delay:0.9s"><text x="470" y="248" font-size="11.5" fill="#e6edf3" font-weight="700">by month</text><text x="535.2" y="248" font-size="10.5" fill="#8b949e">last 12 months</text></g>
 <g class="rise" style="animation-delay:1.3s"><polygon points="491,350 491,347 498,341 498,344" fill="#25070a"/><polygon points="472,347 491,347 498,341 479,341" fill="#7d5155"/><rect x="472" y="347" width="19" height="3" fill="#4a0e13"/></g>
@@ -461,25 +461,25 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <text x="584" y="365" font-size="10" fill="#8b949e" text-anchor="middle">A</text>
 <g class="rise" style="animation-delay:1.58s"><polygon points="627.67,350 627.67,347 634.67,341 634.67,344" fill="#25070a"/><polygon points="608.67,347 627.67,347 634.67,341 615.67,341" fill="#7d5155"/><rect x="608.67" y="347" width="19" height="3" fill="#4a0e13"/></g>
 <text x="618.17" y="365" font-size="10" fill="#8b949e" text-anchor="middle">M</text>
-<g class="rise" style="animation-delay:1.65s"><polygon points="661.83,350 661.83,346.29 668.83,340.29 668.83,344" fill="#681016"/><polygon points="642.83,346.29 661.83,346.29 668.83,340.29 649.83,340.29" fill="#de5e67"/><rect x="642.83" y="346.29" width="19" height="3.71" fill="#d11f2c"/></g>
-<g class="fade" style="animation-delay:2.05s"><text x="654.83" y="336.29" font-size="10" fill="#e6edf3" text-anchor="middle">1</text></g>
+<g class="rise" style="animation-delay:1.65s"><polygon points="661.83,350 661.83,346.37 668.83,340.37 668.83,344" fill="#681016"/><polygon points="642.83,346.37 661.83,346.37 668.83,340.37 649.83,340.37" fill="#de5e67"/><rect x="642.83" y="346.37" width="19" height="3.63" fill="#d11f2c"/></g>
+<g class="fade" style="animation-delay:2.05s"><text x="654.83" y="336.37" font-size="10" fill="#e6edf3" text-anchor="middle">1</text></g>
 <text x="652.33" y="365" font-size="10" fill="#8b949e" text-anchor="middle">J</text>
 <g class="rise" style="animation-delay:1.72s"><polygon points="696,350 696,347 703,341 703,344" fill="#25070a"/><polygon points="677,347 696,347 703,341 684,341" fill="#7d5155"/><rect x="677" y="347" width="19" height="3" fill="#4a0e13"/></g>
 <text x="686.5" y="365" font-size="10" fill="#8b949e" text-anchor="middle">J</text>
-<g class="rise" style="animation-delay:1.79s"><polygon points="730.17,350 730.17,336.33 737.17,330.33 737.17,344" fill="#681016"/><polygon points="711.17,336.33 730.17,336.33 737.17,330.33 718.17,330.33" fill="#de5e67"/><rect x="711.17" y="336.33" width="19" height="13.67" fill="#d11f2c"/></g>
-<g class="fade" style="animation-delay:2.19s"><text x="723.17" y="326.33" font-size="10" fill="#e6edf3" text-anchor="middle">15</text></g>
+<g class="rise" style="animation-delay:1.79s"><polygon points="730.17,350 730.17,337.5 737.17,331.5 737.17,344" fill="#681016"/><polygon points="711.17,337.5 730.17,337.5 737.17,331.5 718.17,331.5" fill="#de5e67"/><rect x="711.17" y="337.5" width="19" height="12.5" fill="#d11f2c"/></g>
+<g class="fade" style="animation-delay:2.19s"><text x="723.17" y="327.5" font-size="10" fill="#e6edf3" text-anchor="middle">15</text></g>
 <text x="720.67" y="365" font-size="10" fill="#8b949e" text-anchor="middle">A</text>
-<g class="rise" style="animation-delay:1.86s"><polygon points="764.33,350 764.33,299.34 771.33,293.34 771.33,344" fill="#681016"/><polygon points="745.33,299.34 764.33,299.34 771.33,293.34 752.33,293.34" fill="#de5e67"/><rect x="745.33" y="299.34" width="19" height="50.66" fill="#d11f2c"/></g>
-<g class="fade" style="animation-delay:2.26s"><text x="757.33" y="289.34" font-size="10" fill="#e6edf3" text-anchor="middle">67</text></g>
+<g class="rise" style="animation-delay:1.86s"><polygon points="764.33,350 764.33,304.59 771.33,298.59 771.33,344" fill="#681016"/><polygon points="745.33,304.59 764.33,304.59 771.33,298.59 752.33,298.59" fill="#de5e67"/><rect x="745.33" y="304.59" width="19" height="45.41" fill="#d11f2c"/></g>
+<g class="fade" style="animation-delay:2.26s"><text x="757.33" y="294.59" font-size="10" fill="#e6edf3" text-anchor="middle">67</text></g>
 <text x="754.83" y="365" font-size="10" fill="#8b949e" text-anchor="middle">S</text>
-<g class="rise" style="animation-delay:1.93s"><polygon points="798.5,350 798.5,290.09 805.5,284.09 805.5,344" fill="#681016"/><polygon points="779.5,290.09 798.5,290.09 805.5,284.09 786.5,284.09" fill="#de5e67"/><rect x="779.5" y="290.09" width="19" height="59.91" fill="#d11f2c"/></g>
-<g class="fade" style="animation-delay:2.33s"><text x="791.5" y="280.09" font-size="10" fill="#e6edf3" text-anchor="middle">80</text></g>
+<g class="rise" style="animation-delay:1.93s"><polygon points="798.5,350 798.5,296.36 805.5,290.36 805.5,344" fill="#681016"/><polygon points="779.5,296.36 798.5,296.36 805.5,290.36 786.5,290.36" fill="#de5e67"/><rect x="779.5" y="296.36" width="19" height="53.64" fill="#d11f2c"/></g>
+<g class="fade" style="animation-delay:2.33s"><text x="791.5" y="286.36" font-size="10" fill="#e6edf3" text-anchor="middle">80</text></g>
 <text x="789" y="365" font-size="10" fill="#8b949e" text-anchor="middle">O</text>
-<g class="rise" style="animation-delay:2s"><polygon points="832.67,350 832.67,317.84 839.67,311.84 839.67,344" fill="#681016"/><polygon points="813.67,317.84 832.67,317.84 839.67,311.84 820.67,311.84" fill="#de5e67"/><rect x="813.67" y="317.84" width="19" height="32.16" fill="#d11f2c"/></g>
-<g class="fade" style="animation-delay:2.4s"><text x="825.67" y="307.84" font-size="10" fill="#e6edf3" text-anchor="middle">41</text></g>
+<g class="rise" style="animation-delay:2s"><polygon points="832.67,350 832.67,321.05 839.67,315.05 839.67,344" fill="#681016"/><polygon points="813.67,321.05 832.67,321.05 839.67,315.05 820.67,315.05" fill="#de5e67"/><rect x="813.67" y="321.05" width="19" height="28.95" fill="#d11f2c"/></g>
+<g class="fade" style="animation-delay:2.4s"><text x="825.67" y="311.05" font-size="10" fill="#e6edf3" text-anchor="middle">41</text></g>
 <text x="823.17" y="365" font-size="10" fill="#8b949e" text-anchor="middle">N</text>
 <g class="rise" style="animation-delay:2.07s"><polygon points="866.83,350 866.83,278 873.83,272 873.83,344" fill="#801a22"/><polygon points="847.83,278 866.83,278 873.83,272 854.83,272" fill="#ff6c78"/><rect x="847.83" y="278" width="19" height="72" fill="#ff3344"/></g>
-<g class="fade" style="animation-delay:2.47s"><text x="859.83" y="268" font-size="10" fill="#e6edf3" text-anchor="middle">97</text></g>
+<g class="fade" style="animation-delay:2.47s"><text x="859.83" y="268" font-size="10" fill="#e6edf3" text-anchor="middle">109</text></g>
 <text x="857.33" y="365" font-size="10" fill="#8b949e" text-anchor="middle">D</text>
 </g><g clip-path="url(#pclip)"><g transform="skewX(-22)"><rect class="sheen" x="-240" y="0" width="150" height="420" fill="url(#sheen)" style="animation-delay:2.66s"/></g></g></g></g></g>
 </svg>
