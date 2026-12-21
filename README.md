@@ -10,7 +10,7 @@
 <br>
 <img src="assets/dark/stats.svg" alt="GitHub stats and top languages" width="100%">
 <br>
-<img src="assets/dark/city.svg" alt="3D contribution city: 318 contributions, 27-day streak" width="100%">
+<img src="assets/dark/city.svg" alt="3D contribution city: 320 contributions, 28-day streak" width="100%">
 <br>
 <img src="assets/dark/projects.svg" alt="projects" width="100%">
 <br>
