@@ -142,6 +142,7 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <g class="rise" style="animation-delay:2.17s"><polygon points="791.5,133.5 791.5,95.29 797.1,89.29 797.1,127.5" fill="#480a10"/><polygon points="780,95.29 791.5,95.29 797.1,89.29 785.6,89.29" fill="#ae575e" class="wv" style="animation-delay:5.45s"/><rect x="780" y="95.29" width="11.5" height="38.21" fill="#8f1520"/></g>
 <g class="rise" style="animation-delay:2.2s"><polygon points="806.5,133.5 806.5,102.25 812.1,96.25 812.1,127.5" fill="#480a10"/><polygon points="795,102.25 806.5,102.25 812.1,96.25 800.6,96.25" fill="#ae575e" class="wv" style="animation-delay:5.5s"/><rect x="795" y="102.25" width="11.5" height="31.25" fill="#8f1520"/></g>
 <g class="rise" style="animation-delay:2.23s"><polygon points="821.5,133.5 821.5,110.84 827.1,104.84 827.1,127.5" fill="#25070a"/><polygon points="810,110.84 821.5,110.84 827.1,104.84 815.6,104.84" fill="#7d5155" class="wv" style="animation-delay:5.55s"/><rect x="810" y="110.84" width="11.5" height="22.66" fill="#4a0e13"/></g>
+<polygon points="825,132 836.5,132 842.1,126 830.6,126" fill="#1a1f27"/>
 <polygon points="38,139.5 49.5,139.5 55.1,133.5 43.6,133.5" fill="#1a1f27"/>
 <polygon points="53,139.5 64.5,139.5 70.1,133.5 58.6,133.5" fill="#1a1f27"/>
 <polygon points="68,139.5 79.5,139.5 85.1,133.5 73.6,133.5" fill="#1a1f27"/>
